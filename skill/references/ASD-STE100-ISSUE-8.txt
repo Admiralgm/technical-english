@@ -1,0 +1,8 @@
+The full ASD-STE100 Issue 8 specification text (45,338 lines, 620KB) is available locally at:
+  references/ASD-STE100-ISSUE-8-full.txt (relative to skill directory)
+
+To read it: read_file references/ASD-STE100-ISSUE-8-full.txt (paginated, use offset/limit)
+
+This is a copy of the source PDF text extraction. The original PDF (2.2 MB) was at /tmp/ASD-STE100-ISSUE-8.pdf — volatile, cleared on reboot.
+
+Official download: https://www.asd-ste100.org/STE_downloads.html (request form for Issue 9)
